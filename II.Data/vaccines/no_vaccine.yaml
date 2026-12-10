@@ -1,0 +1,74 @@
+---
+name: no vaccine
+effect:
+  non_medical:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: none
+    monthly_waning: 0
+  out_upper:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: none
+    monthly_waning: 0
+  out_lower:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: none
+    monthly_waning: 0
+  hosp_narrow:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: Assumption
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_broad:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: Assumption
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  mort:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: none
+    monthly_waning: 0
+
+  
+adverse_events:
+  grade3_local:
+    nom: 0
+    denom: 1
+    distribution: none
+    ref: none
+  grade3_systemic:
+    nom: 0
+    denom: 1
+    distribution: none
+    ref: none
+  grade4_local:
+    nom: 0
+    denom: 1
+    distribution: none
+    ref: none
+  grade4_systemic:
+    nom: 0
+    denom: 1
+    distribution: none
+    ref: none

@@ -1,0 +1,25 @@
+age_start,age_end,risk group,coverage,reference
+50,59,average,0,Not eligible: average risk <70
+60,64,average,0,Not eligible: average risk <70
+65,69,average,0,Not eligible: average risk <70
+70,74,average,0.533,Deelname COVID-19-vaccinatie in Nederland 2024
+75,79,average,0.601,Deelname COVID-19-vaccinatie in Nederland 2024
+80,84,average,0.607,Deelname COVID-19-vaccinatie in Nederland 2024
+85,89,average,0.572,Deelname COVID-19-vaccinatie in Nederland 2024
+90,100,average,0.481,Deelname COVID-19-vaccinatie in Nederland 2024
+50,59,low,0,Not eligible: low risk <70
+60,64,low,0,Not eligible: low risk <70
+65,69,low,0,Not eligible: low risk <70
+70,74,low,0.533,Deelname COVID-19-vaccinatie in Nederland 2024
+75,79,low,0.601,Deelname COVID-19-vaccinatie in Nederland 2024
+80,84,low,0.607,Deelname COVID-19-vaccinatie in Nederland 2024
+85,89,low,0.572,Deelname COVID-19-vaccinatie in Nederland 2024
+90,100,low,0.481,Deelname COVID-19-vaccinatie in Nederland 2024
+50,59,high,0.1155,Zeevat et al.
+60,64,high,0.291,Deelname COVID-19-vaccinatie in Nederland 2024
+65,69,high,0.421,Deelname COVID-19-vaccinatie in Nederland 2024
+70,74,high,0.533,Deelname COVID-19-vaccinatie in Nederland 2024
+75,79,high,0.601,Deelname COVID-19-vaccinatie in Nederland 2024
+80,84,high,0.607,Deelname COVID-19-vaccinatie in Nederland 2024
+85,89,high,0.572,Deelname COVID-19-vaccinatie in Nederland 2024
+90,100,high,0.481,Deelname COVID-19-vaccinatie in Nederland 2024

@@ -1,0 +1,86 @@
+---
+name: COVID current
+effect:
+  non_medical:
+    initial:
+      point: .5
+      low: .44
+      high: .56
+      ref: VASCO cohort
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  out_upper:
+    initial:
+      point: .5
+      low: .44
+      high: .56
+      ref: VASCO cohort
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  out_lower:
+    initial:
+      point: .5
+      low: .44
+      high: .56
+      ref: VASCO cohort
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_narrow:
+    initial:
+      point: .707
+      low: .666
+      high: .743
+      ref: Werkhoven et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_broad:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: Not used in base case
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  mort:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: Not used in base case
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+
+  
+adverse_events:
+  grade3_local:
+    nom: 122
+    denom: 5706
+    distribution: beta
+    ref: BNT162b2 (assumed equal to mRNA-1273; Chalkias et al., Lancet Infect Dis 2025)
+  grade3_systemic:
+    nom: 329
+    denom: 5706
+    distribution: beta
+    ref: BNT162b2 (assumed equal to mRNA-1273; Chalkias et al., Lancet Infect Dis 2025)
+  grade4_local:
+    nom: 0
+    denom: 5706
+    distribution: none
+    ref: BNT162b2 (assumed equal to mRNA-1273; Chalkias et al., Lancet Infect Dis 2025)
+  grade4_systemic:
+    nom: 1
+    denom: 5706
+    distribution: beta
+    ref: BNT162b2 (assumed equal to mRNA-1273; Chalkias et al., Lancet Infect Dis 2025)

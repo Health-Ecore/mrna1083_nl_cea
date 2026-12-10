@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+*.parquet
+.quarto/
+Rplots.pdf
+.claude/source_context/
+II.Data/uti/base_utilities.RDS

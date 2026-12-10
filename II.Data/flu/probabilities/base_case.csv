@@ -1,0 +1,21 @@
+explanation,agegroup,category,param,age_start,age_end,nom,denom,se,min,max,distribution,reference
+Probability ICU,0-9,all,p_hosp_icu,0,9,70,16809,,,,beta,Rozenbaum 2014
+Probability ICU,10-17,all,p_hosp_icu,10,17,33,1743,,,,beta,Rozenbaum 2014
+Probability ICU,18-49,all,p_hosp_icu,18,49,1071,16085,,,,beta,Rozenbaum 2014
+Probability ICU,50-64,all,p_hosp_icu,50,64,1900,19290,,,,beta,Rozenbaum 2014
+Probability ICU,65-74,all,p_hosp_icu,65,74,1793,19553,,,,beta,Rozenbaum 2014
+Probability ICU,75-84,all,p_hosp_icu,75,84,1932,26349,,,,beta,Rozenbaum 2014
+Probability ICU,85-100,all,p_hosp_icu,85,100,442,16287,,,,beta,Rozenbaum 2014
+Probability of GP visit for patients infected with flu,45-64,arti,p_gp_visit,45,64,21.49,100,,18.0000,25.5000,pert,Friesema 2009
+Probability of GP visit for patients infected with flu,65+,arti,p_gp_visit,65,100,30.16,100,,24.1000,37.8000,pert,Friesema 2009
+General practitioner visits flu,45-64,all,p_gp_flu,45,64,158,10000,,,,none,RIVM
+General practitioner visits flu,65+,all,p_gp_flu,65,101,163,10000,,,,none,RIVM
+Emergency department visits leading to hospitalization,0-59,all,p_ed_hosp,0,59,46,65,,,,beta,Korsten 2025
+Emergency department visits leading to hospitalization,60+,all,p_ed_hosp,60,100,217,283,,,,beta,Korsten 2025
+Mortality in nursing homes (annual),all,all,p_nurhom_mort,18,100,34.8,100,,,,none,Manyam 2024
+Mortality nursing homes due to flu (as a percentage of total mortality),all,all,p_nurhom_mort_flu,18,100,5.2,100,,,,none,Manyam 2024; RIVM
+Share of annual other cardiorespiratory admissions within the respiratory season (weeks 40-20),all,all,p_hosp_broad_season,18,120,33,52,,26,39,uniform,"33 of 52 weeks (weeks 40-20), equal to the median FLUNITY-HD follow-up of 232 days (Johansen et al. Lancet 2025); uniform range 6 months (26 weeks; van der Pol et al. 2024) to 9 months (39 weeks)"
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,

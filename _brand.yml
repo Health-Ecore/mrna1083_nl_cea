@@ -1,0 +1,33 @@
+color:
+  palette:
+    blue: "#0091d3"
+    green: "#82bb25"
+    pink: "#ed1262"
+    brick: "#94372f"
+    teal: "#00775e"
+    navy: "#073763"
+  background: "#FFF"
+  foreground: "#333"
+  primary: blue
+logo:
+  small: assets/logos/HE_logo_mark.svg
+  medium: assets/logos/he_logo.png
+  large: assets/logos/he_logo_large.png
+typography:
+  fonts:
+    - family: Open Sans
+      source: google
+      weight: [300, 400, 900]
+      style: [normal, italic]
+    - family: Fira Code
+      source: google
+  base: 
+    family: Open Sans
+    weight: 400
+  headings:
+    family: Open Sans
+    color: blue
+    weight: 200
+  monospace:
+    family: Fira Code
+    size: 0.8em

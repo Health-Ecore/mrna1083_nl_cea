@@ -1,0 +1,93 @@
+---
+name: mRNA influenza
+reference: flu_sd
+effect:
+  non_medical:
+    initial:
+      - min_age: 50
+        max_age: 64
+        point: .261
+        low: .123
+        high: .377
+        ref: Leroux-Roels et al.
+      - min_age: 65
+        max_age: 120
+        point: .274
+        low: .121
+        high: .400
+        ref: Leroux-Roels et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  out_upper:
+    initial:
+      point: .276
+      low: -.013
+      high: .482
+      ref: Leroux-Roels et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  out_lower:
+    initial:
+      point: .276
+      low: -.013
+      high: .482
+      ref: Leroux-Roels et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_narrow:
+    initial:
+      point: .479
+      low: .128
+      high: .689
+      ref: Leroux-Roels et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_broad:
+    initial:
+      point: .044
+      low: .005
+      high: .082
+      ref: Estimate (FLUNITY-HD)
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  mort:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: Not used in base case
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+adverse_events:
+  grade3_local:
+    nom: 125
+    denom: 4004
+    distribution: beta
+    ref: combination vaccine mRNA-1083 (EMA mCOMBRIAX assessment, Study 301) - full combi AE profile attributed to the flu component for modelling purposes
+  grade3_systemic:
+    nom: 364
+    denom: 4004
+    distribution: beta
+    ref: combination vaccine mRNA-1083 (EMA mCOMBRIAX assessment, Study 301) - full combi AE profile attributed to the flu component for modelling purposes
+  grade4_local:
+    nom: 0
+    denom: 4004
+    distribution: none
+    ref: combination vaccine mRNA-1083 (EMA mCOMBRIAX assessment, Study 301) - full combi AE profile attributed to the flu component for modelling purposes
+  grade4_systemic:
+    nom: 4
+    denom: 4004
+    distribution: beta
+    ref: combination vaccine mRNA-1083 (EMA mCOMBRIAX assessment, Study 301) - full combi AE profile attributed to the flu component for modelling purposes

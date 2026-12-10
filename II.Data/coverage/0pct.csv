@@ -1,0 +1,4 @@
+age_start,age_end,risk group,coverage,reference
+0,100,average,0,assumption
+0,100,low,0,assumption
+0,100,high,0,assumption

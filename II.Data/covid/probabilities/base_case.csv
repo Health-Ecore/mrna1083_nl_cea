@@ -1,0 +1,54 @@
+explanation,agegroup,category,param,age_start,age_end,nom,denom,se,min,max,distribution,reference
+Hospital incidence,0-0,all,p_hosp_inc_all,0,0,489.2363837,100000,4.27797E-05,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,1-4,all,p_hosp_inc_all,1,4,57.51130603,100000,5.02889E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,5-9,all,p_hosp_inc_all,5,9,8.03052565,100000,7.02204E-07,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,10-14,all,p_hosp_inc_all,10,14,4.144980567,100000,3.62445E-07,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,15-19,all,p_hosp_inc_all,15,19,5.393945844,100000,4.71657E-07,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,20-24,all,p_hosp_inc_all,20,24,7.296543683,100000,6.38023E-07,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,25-29,all,p_hosp_inc_all,25,29,11.49396718,100000,1.00505E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,30-34,all,p_hosp_inc_all,30,34,15.84136228,100000,1.3852E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,35-39,all,p_hosp_inc_all,35,39,17.10534187,100000,1.49572E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,40-44,all,p_hosp_inc_all,40,44,18.94943039,100000,1.65697E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,45-49,all,p_hosp_inc_all,45,49,21.96487103,100000,1.92065E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,50-54,all,p_hosp_inc_all,50,54,34.34296894,100000,3.00301E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,55-59,all,p_hosp_inc_all,55,59,50.26034614,100000,4.39486E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,60-64,all,p_hosp_inc_all,60,64,77.19242852,100000,6.74985E-06,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,65-69,all,p_hosp_inc_all,65,69,117.8229573,100000,1.03027E-05,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,70-74,all,p_hosp_inc_all,70,74,168.2672443,100000,1.47136E-05,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,75-79,all,p_hosp_inc_all,75,79,254.7637305,100000,2.2277E-05,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,80-84,all,p_hosp_inc_all,80,84,393.4060544,100000,3.44001E-05,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,85-89,all,p_hosp_inc_all,85,89,532.0552283,100000,4.65239E-05,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,90-94,all,p_hosp_inc_all,90,94,575.6920848,100000,5.03396E-05,,,truncnorm,LCPS; CBS 2022 hosp data
+Hospital incidence,95+,all,p_hosp_inc_all,95,119,525.6122042,100000,4.59605E-05,,,truncnorm,LCPS; CBS 2022 hosp data
+Probability ICU,0-0,all,p_hosp_icu,0,0,0,0,,,,beta,LCPS; NICE data
+Probability ICU,1-4,all,p_hosp_icu,1,4,0,0,,,,beta,LCPS; NICE data
+Probability ICU,5-9,all,p_hosp_icu,5,9,0,0,,,,beta,LCPS; NICE data
+Probability ICU,10-14,all,p_hosp_icu,10,14,0,0,,,,beta,LCPS; NICE data
+Probability ICU,15-19,all,p_hosp_icu,15,19,0,0,,,,beta,LCPS; NICE data
+Probability ICU,20-24,all,p_hosp_icu,20,24,12554.43414,123596.9374,,,,beta,LCPS; NICE data
+Probability ICU,25-29,all,p_hosp_icu,25,29,12746.48474,149994.7673,,,,beta,LCPS; NICE data
+Probability ICU,30-34,all,p_hosp_icu,30,34,13161.92682,259420.2952,,,,beta,LCPS; NICE data
+Probability ICU,35-39,all,p_hosp_icu,35,39,13364.50742,383927.8504,,,,beta,LCPS; NICE data
+Probability ICU,40-44,all,p_hosp_icu,40,44,13472.86256,508637.7082,,,,beta,LCPS; NICE data
+Probability ICU,45-49,all,p_hosp_icu,45,49,13197.37391,275439.1332,,,,beta,LCPS; NICE data
+Probability ICU,50-54,all,p_hosp_icu,50,54,12960.31322,193206.3967,,,,beta,LCPS; NICE data
+Probability ICU,55-59,all,p_hosp_icu,55,59,12888.19506,176428.043,,,,beta,LCPS; NICE data
+Probability ICU,60-64,all,p_hosp_icu,60,64,12801.01557,159299.8188,,,,beta,LCPS; NICE data
+Probability ICU,65-69,all,p_hosp_icu,65,69,13059.85338,221550.0234,,,,beta,LCPS; NICE data
+Probability ICU,70-74,all,p_hosp_icu,70,74,12864.97503,171562.0091,,,,beta,LCPS; NICE data
+Probability ICU,75-79,all,p_hosp_icu,75,79,13005.31289,205169.2165,,,,beta,LCPS; NICE data
+Probability ICU,80-84,all,p_hosp_icu,80,84,13439.98054,463458.2759,,,,beta,LCPS; NICE data
+Probability ICU,85-89,all,p_hosp_icu,85,89,13703.29892,1484995.261,,,,beta,LCPS; NICE data
+Probability ICU,90+,all,p_hosp_icu,90,119,13767.95588,3067277.163,,,,beta,LCPS; NICE data
+Probability of GP visit for patients infected with covid,45-64,arti,p_gp_visit,45,64,21.49,100,,18.0000,25.5000,pert,Friesema 2009
+Probability of GP visit for patients infected with covid,65+,arti,p_gp_visit,65,100,30.16,100,,24.1000,37.8000,pert,Friesema 2009
+General practitioner visits covid,45-64,all,p_gp_covid,45,64,637,100000,,,,none,NIVEL
+General practitioner visits covid,65+,all,p_gp_covid,65,101,1277,100000,,,,none,NIVEL
+Emergency department visits leading to hospitalization,0-59,all,p_ed_hosp,0,59,46,65,,,,beta,Korsten 2025
+Emergency department visits leading to hospitalization,60+,all,p_ed_hosp,60,100,217,283,,,,beta,Korsten 2025
+Mortality in nursing homes (annual),all,all,p_nurhom_mort,18,100,34.8,100,,,,none,Manyam 2024
+Mortality nursing homes due to covid (as a percentage of total mortality),all,all,p_nurhom_mort_covid,18,100,6.604,100,,,,none,Manyam 2024; RIVM
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,

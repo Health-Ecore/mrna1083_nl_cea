@@ -1,0 +1,85 @@
+---
+name: standard-dose influenza
+reference: no_vaccine
+effect:
+  non_medical:
+    initial:
+      point: .53
+      low: .46
+      high: .60
+      ref: Kissling et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  out_upper:
+    initial:
+      point: .53
+      low: .46
+      high: .60
+      ref: Kissling et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  out_lower:
+    initial:
+      point: .53
+      low: .46
+      high: .60
+      ref: Kissling et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_narrow:
+    initial:
+      point: .53
+      low: .46
+      high: .60
+      ref: Kissling et al.
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_broad:
+    initial:
+      point: .285
+      low: .100
+      high: .423
+      ref: "van der Pol et al. 2024"
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  mort:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: Not used in base case
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+adverse_events:
+  grade3_local:
+    nom: 4
+    denom: 2997
+    distribution: beta
+    ref: Leroux-Roels et al.
+  grade3_systemic:
+    nom: 27
+    denom: 2997
+    distribution: beta
+    ref: Leroux-Roels et al.
+  grade4_local:
+    nom: 0
+    denom: 2997
+    distribution: none
+    ref: Leroux-Roels et al.
+  grade4_systemic:
+    nom: 0
+    denom: 2997
+    distribution: none
+    ref: Leroux-Roels et al.

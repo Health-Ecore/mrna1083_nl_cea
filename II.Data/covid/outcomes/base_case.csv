@@ -1,0 +1,16 @@
+category,item,start_age,end_age,mean,sd,distribution,reference
+decrement,utility decrement (average),0,100,0.199,0.005,gamma,Veijer 2026 (Chapter 5)
+decrement,utility decrement (mild),0,100,0.160,0.005,gamma,Veijer 2026 (Chapter 5)
+duration,non-gp attended care,0,100,7.70,0.38,gamma,Van der Pol 2024
+productivity_factor,non-gp attended care,0,100,0.50,,none,assumption
+productivity_factor,gp-attended care,0,100,0.50,,none,assumption
+duration,gp-attended care,0,100,11.52,0.17,gamma,Veijer 2026 (Chapter 5)
+duration,hospitalization,50,64,4.03,7.15,gamma,Rozenbaum 2015
+duration,hospitalization,65,74,5.2,7.94,gamma,Rozenbaum 2015
+duration,hospitalization,75,84,6.2,7.68,gamma,Rozenbaum 2015
+duration,hospitalization,85,100,6.5,7.41,gamma,Rozenbaum 2015
+qaly_loss,QALY loss following hospitalization,0,100,0.11,0.014,gamma,Mangen 2017
+qaly_loss,local adverse event,0,100,0.0000,,none,assumption
+qaly_loss,systemic adverse event,0,100,0.000438356,1.36986E-05,gamma,Veijer 2026 (Chapter 5); Following Kim DeLuca 2023
+life_expectancy,life expectancy nursing homes (years),18,100,0.164907,0.032338,gamma,Calculation
+decrement,utility decrement nursing home,18,100,0,,none,Pig?owska 2023

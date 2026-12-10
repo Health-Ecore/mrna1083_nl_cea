@@ -1,0 +1,86 @@
+---
+name: COVID  1283
+effect:
+  non_medical:
+    initial:
+      point: .359
+      low: .204
+      high: .497
+      ref: Moderna - all medically attended as proxy
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  out_upper:
+    initial:
+      point: .390
+      low: .233
+      high: .537
+      ref: Moderna
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  out_lower:
+    initial:
+      point: .390
+      low: .233
+      high: .537
+      ref: Moderna
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_narrow:
+    initial:
+      point: .470
+      low: .054
+      high: .748
+      ref: Moderna
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  hosp_broad:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: Not used in base case
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+  mort:
+    initial:
+      point: 0
+      low: 0
+      high: 0
+      ref: Not used in base case
+    linear_waning_stable: 12
+    linear_waning_zero: 48
+    sigmoid_waning_stable: 12
+    sigmoid_waning_zero: 48
+
+  
+adverse_events:
+  grade3_local:
+    nom: 0
+    denom: 5702
+    distribution: none
+    ref: combi COVID component; AE counted once on flu component (mRNA-1083) to avoid double counting
+  grade3_systemic:
+    nom: 0
+    denom: 5702
+    distribution: none
+    ref: combi COVID component; AE counted once on flu component (mRNA-1083) to avoid double counting
+  grade4_local:
+    nom: 0
+    denom: 5702
+    distribution: none
+    ref: combi COVID component; AE counted once on flu component (mRNA-1083) to avoid double counting
+  grade4_systemic:
+    nom: 0
+    denom: 5702
+    distribution: none
+    ref: combi COVID component; AE counted once on flu component (mRNA-1083) to avoid double counting
